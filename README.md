@@ -10,6 +10,10 @@ by Vlad Zahorodnii (Plasma 6). The original files are kept in [`upstream/`](upst
 
 ## Install
 
+This project uses the SignPath Foundation for code signing: free code signing provided by
+[SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+See the [code signing policy](CODE_SIGNING_POLICY.md).
+
 **Option 1: download.** Get `ShakeCursor.exe` from the
 [latest release](https://github.com/ksuvar/shakecursor-windows/releases/latest), run it, and click **Install**.
 
