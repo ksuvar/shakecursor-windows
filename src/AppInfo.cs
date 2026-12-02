@@ -23,6 +23,7 @@ namespace ShakeCursor
         public const string Version = "1.2.0";
         public const string Author = "ksuvar";
         public const string Url = "https://github.com/ksuvar/shakecursor-windows";
+        public const string SponsorUrl = "https://github.com/sponsors/ksuvar";
 
         static Icon s_icon;
         public static Icon Icon

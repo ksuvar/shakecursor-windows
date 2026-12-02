@@ -44,7 +44,8 @@ namespace ShakeCursor
             m_autostart = new ToolStripMenuItem("Start with Windows", null, delegate { Installer.Autostart = !Installer.Autostart; });
             var about = new ToolStripMenuItem("About / GitHub", null, delegate { OpenUrl(AppInfo.Url); });
             var update = new ToolStripMenuItem("Check for updates...", null, delegate { CheckForUpdates(); });
-            var star = new ToolStripMenuItem("Enjoying Shake Cursor? Please give it a ★ on GitHub", null, delegate { OpenUrl(AppInfo.Url); });
+            var support = new ToolStripMenuItem("Support Shake Cursor ♥", null, delegate { OpenUrl(AppInfo.SponsorUrl); });
+            var star = new ToolStripMenuItem("Star on GitHub", null, delegate { OpenUrl(AppInfo.Url); });
             m_uninstall = new ToolStripMenuItem("Uninstall...", null, delegate { Uninstall(); });
             var quit = new ToolStripMenuItem("Quit", null, delegate { ExitThread(); });
 
@@ -54,7 +55,9 @@ namespace ShakeCursor
                 header, new ToolStripSeparator(),
                 m_enabled, settings, style, m_autostart,
                 new ToolStripSeparator(),
-                update, about, star, m_uninstall, quit,
+                update, about, m_uninstall,
+                new ToolStripSeparator(),
+                support, star, quit,
             });
             m_menu.Opening += delegate { RefreshMenu(); };
 

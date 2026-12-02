@@ -20,5 +20,5 @@ and signed only after a maintainer approves each signing request.
 This program will not transfer any information to other networked systems unless specifically requested by the user or
 the person installing or operating it.
 
-The only network-related action is **Check for updates...** in the tray menu. It asks before opening the releases page in
-your web browser. The program itself never connects to the internet.
+The program itself never connects to the internet. A few tray menu items (**Check for updates...**, **About / GitHub**,
+**Support Shake Cursor** and **Star on GitHub**) open a web page in your default browser, and only when you click them.

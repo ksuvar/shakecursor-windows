@@ -51,13 +51,15 @@ Click the icon to open the settings, or right-click it for the menu:
 | Start with Windows | Toggles autostart |
 | Check for updates... | Shows your version and opens the latest release on GitHub. Running the new exe updates it and keeps your settings and pointers |
 | About / GitHub | Opens this page |
-| Please give it a ★ on GitHub | Opens this page, if you'd like to star it |
 | Uninstall... | Removes the app and puts your previous pointers back |
+| Support Shake Cursor ♥ | Opens the GitHub Sponsors page |
+| Star on GitHub | Opens this page |
+| Quit | Closes Shake Cursor |
 
 Opening Shake Cursor from the Start menu while it's already running opens its settings.
 
-Shake Cursor never updates itself and never connects to the internet. **Check for updates...** just opens the
-releases page in your browser.
+Shake Cursor never updates itself and never connects to the internet. **Check for updates...**, **About / GitHub**,
+**Support Shake Cursor** and **Star on GitHub** only open a page in your default browser.
 
 ## Works with any pointer set
 
@@ -118,6 +120,15 @@ pushing a `v*` tag attaches the exe to a release.
 - If the app is killed while the pointer is enlarged, the real pointer stays hidden. Starting the app again brings it back,
   and so does **Mouse settings → Additional mouse settings → Pointers → Apply**.
 - Uninstalling restores the pointers you had before installing.
+
+## Support
+
+Shake Cursor is free, and sponsorship pays for the time that goes into developing it.
+
+- [Sponsor on GitHub](https://github.com/sponsors/ksuvar)
+- [Support the project on Buy Me a Coffee](https://www.buymeacoffee.com/keremsuvar)
+
+If you can't sponsor, a star or a bug report helps too.
 
 ## License and credits
 
