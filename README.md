@@ -10,10 +10,6 @@ by Vlad Zahorodnii (Plasma 6). The original files are kept in [`upstream/`](upst
 
 ## Install
 
-This project uses the SignPath Foundation for code signing: free code signing provided by
-[SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
-See the [code signing policy](CODE_SIGNING_POLICY.md).
-
 **Option 1: download.** Get `ShakeCursor.exe` from the
 [latest release](https://github.com/ksuvar/shakecursor-windows/releases/latest), run it, and click **Install**.
 
@@ -134,8 +130,6 @@ If you can't sponsor, a star or a bug report helps too.
 
 - Code: GPL-2.0-or-later, the same as KWin. See [LICENSE](LICENSE).
   The shake detection and effect logic are based on KWin's shakecursor plugin by Vlad Zahorodnii.
-- Code signing: free code signing provided by [SignPath.io](https://about.signpath.io), certificate by
-  [SignPath Foundation](https://signpath.org). See [CODE_SIGNING_POLICY.md](CODE_SIGNING_POLICY.md).
 - Breeze pointers: the KDE Breeze cursor theme, converted to Windows format by
   [black7375/Breeze-Cursors-for-Windows](https://github.com/black7375/Breeze-Cursors-for-Windows), CC BY 3.0.
   See [assets/cursors/breeze/NOTICE.md](assets/cursors/breeze/NOTICE.md).
